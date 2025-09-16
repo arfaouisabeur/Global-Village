@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+</head>
+<body>
+
+
+
+
+  <div class="ab">
+    <!-- Header -->
+    <header class="header">
+      <a href="index.html"> <img src="img/favicon.png" alt="Global Village Logo" class="logo" /></a>
+      <div class="hamburger" id="hamburger">&#9776;</div>
+      <nav id="nav-menu">
+        <a href="./index.html">Home</a>
+        <a href="./speakers.html">Speakers</a>
+        <a href="./partners.html">Partners</a>
+      </nav>
+    </header>
+
+
+  <!-- Registration Section -->
+  <section class="register-page no">
+    <div class="in">
+    
+    <h1>✅ You're In!</h1>
+    <p class="sub-header">Thanks for registering for Global Village 🎉</p>
+    <p class="desc">
+       We’ve sent you a  <strong>confirmation Email</strong> with your personal QR code.
+📩 Please check your inbox (and spam folder just in case). 
+📲 You’ll need to show the QR code at the entrance on event day it’s your access pass!
+    </p>
+    
+     <a href="./index.html" class="btn-primary">Back to Home</a>
+   
+    </div>
+  </section>
+  </div>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-column">
+      <h4>Event Hub</h4>
+      <ul>
+        <li><a href="./index.html">About Us</a></li>
+        <li><a href="./speakers.html">Speakers</a></li>
+        <li>        <a href="./partners.html">Partners</a>
+</li>
+        <li><a href="./register.html">Register</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Contact Us</h4>
+      <ul>
+        <li><a href="mailto:Global.Village.Medina@gmail.com">Global.Village.Medina@gmail.com</a></li>
+        <li><a href="tel:+21628880729">+216 28 880 729</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Socials</h4>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/events/728683419516837" target="_blank"><img src="img/facebook.png" alt="Facebook Icon" /></a>
+        <a href="https://www.instagram.com/global_village_2k25/" target="_blank"><img src="img/instagram.png" alt="Instagram Icon" /></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+  <!-- Shared JS (hamburger, etc.) -->
+  <script>
+    const hamburger = document.getElementById("hamburger");
+    const navMenu = document.getElementById("nav-menu");
+    hamburger.addEventListener("click", () => navMenu.classList.toggle("active"));
+  </script>
+
+</body>
+</html>

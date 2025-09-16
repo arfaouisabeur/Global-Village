@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global Village</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,400;0,600;1,200;1,400;1,600&display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  
+
+  <link rel="icon" type="image/x-icon" href="img/favicon.png">
+</head>
+
+
+<a href="#hero" class="scroll-up-btn" id="scrollUpBtn">
+  ↑ Register Now
+</a>
+<body>
+
+  <!-- Decorative Shape -->
+  <img src="img/bgvv.png" class="bg-shapervv" alt="Decorative Shape">
+
+  <img src="img/yellow-shape.png" class="bg-shape" alt="Decorative Shape">
+  <img src="img/gre.png" class="bg-shapeg" alt="Decorative Shape">
+  <img src="img/bgre.png" class="bg-shaper" alt="Decorative Shape">
+  <img src="img/bgrose.png" class="bg-shapero" alt="Decorative Shape">
+  <img src="img/bgph.png" class="bg-shaperph" alt="Decorative Shape">
+    <img src="img/bgrose2.png" class="bg-shapero2" alt="Decorative Shape">
+
+
+
+
+
+
+  <div class="bb">
+    <!-- Header -->
+    <header class="header">
+      <a href="index.html"> <img src="img/favicon.png" alt="Global Village Logo" class="logo" /></a>
+      <div class="hamburger" id="hamburger">&#9776;</div>
+      <nav id="nav-menu">
+        <a href="./index.html">Home</a>
+        <a href="./speakers.html">Speakers</a>
+        <a href="./partners.html">Partners</a>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <h1>One World, One Place.</h1>
+      <p>Cultures, Flavors, And Stories Come Alive At Global Village.</p>
+      <a href="register.html"><button class="btn-primary">Register Now !</button></a>
+
+      <div class="countdown">
+        <div><label>Days</label><span id="days">--</span></div>
+        <div><label>Hours</label><span id="hours">--</span></div>
+        <div><label>Minutes</label><span id="minutes">--</span></div>
+        <div><label>Seconds</label><span id="seconds">--</span></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="about-text">
+      <h2>About The Event</h2>
+      <p><strong> Global Village </strong>is an intercultural celebration hosted by <strong> AIESEC in Tunisia – Medina
+        </strong>, bringing together people from around the world to share their cultures, traditions, and stories. </p>
+      <br>
+      <p>Through interactive booths, traditional food, live performances, and cultural showcases, the event creates a
+        vibrant space where <strong> diversity is celebrated and meaningful connections are made.</strong> </p>
+      <br>
+      <p>Whether you're passionate about travel, curious about different cultures, or simply looking for a unique
+        experience Global Village invites you to explore the world without leaving your city.</p>
+    </div>
+    <div class="about-video">
+  <div class="about-video">
+  <div class="video-fixed">
+    <!-- 👇 Image has same class as video so it inherits the same CSS -->
+    <img
+      src="img/vboxi.png"
+      alt="Play Video"
+      id="video-thumbnail"
+      class="video-fixed"
+      style="cursor: pointer;"
+    />
+
+    <!-- 👇 Hidden video with same styling -->
+    <video
+      controls
+      poster="img/video-thumb.jpg"
+      id="real-video"
+      class="video-fixed"
+      style="display: none;"
+    >
+      <source src="img/the after movie.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+  </div>
+</div>
+
+</div>
+  </section>
+
+  <!-- AIESEC Section -->
+  <section class="aiesec-section">
+    <div class="aiesec-image">
+      <img src="img/Group.png" alt="AIESEC Photo Group" class="apg">
+      <img src="img/Group h.png" alt="AIESEC Photo Grouph" class="apgh">
+
+    </div>
+    <div class="aiesec-text">
+      <h2>AIESEC In Tunisia – Medina</h2>
+
+
+
+      <p> <strong> Global Village </strong> is proudly hosted by AIESEC in Tunisia – Medina, a local committee of the
+        world’s largest
+        youth-led organization.</p>
+      <p> <strong> AIESEC </strong> is a global platform that empowers young people to develop leadership through
+        cross-cultural
+        experiences, volunteering, and internships in over 100 countries. As one of its dynamic local entities,
+      </p>
+      <p> <strong> AIESEC in Tunisia - Medina </strong> is based in Manouba and is composed of passionate students and
+        young leaders who
+        strive to create impactful projects that connect cultures and foster youth engagement. Through events like
+        Global Village, this organisation brings its vision to life — building bridges between people, promoting
+        diversity, and empowering the next generation.
+      </p>
+    </div>
+  </section>
+
+  <div class="tt">
+    <!-- Benefits Section -->
+    <section class="benefits" id="benefits">
+  <h2>Why You Should Join Event</h2>
+  <div class="row">
+    <div class="card green" onclick="toggleCard(this)">
+      <h2>Discover the World — No Flight Needed</h2>
+        <img class="toggle-arrow" src="img/arrowd.png" alt="Toggle arrow" />
+
+      <p>From Asia to Africa, Europe to Latin America — explore dozens of cultures through traditional food, music,
+        clothing, and authentic stories.</p>
+      <img class="image" src="./img/earth.png" alt="" />
+    </div>
+    <div class="card green" onclick="toggleCard(this)">
+      <h2>Meet Incredible People</h2>
+      <img class="toggle-arrow" src="img/arrowd.png" alt="Toggle arrow" />
+      <p>Exchange with international youth, travelers, and local changemakers. You'll leave with new friends, new
+        ideas, and new memories.</p>
+      <img class="image" src="./img/handshake.png" alt="" />
+    </div>
+    <div class="card blue" onclick="toggleCard(this)">
+      <h2>Create Moments That Matter</h2>
+      <img class="toggle-arrow" src="img/arrowd.png" alt="Toggle arrow" />
+      <p>Whether you come for the vibes, the pictures, or the cultural journey you'll leave with moments worth
+        remembering (and sharing!).</p>
+      <img class="image" src="img/pht.png" alt="" />
+    </div>
+    <div class="card red" onclick="toggleCard(this)">
+      <h2>Feel the Energy</h2>
+      <img class="toggle-arrow" src="img/arrowd.png" alt="Toggle arrow" />
+      <p>Dance, taste, laugh and connect. Global Village is not just an event it's a celebration of life, diversity,
+        and human connection.</p>
+      <img class="image" src="img/baffle.png" alt="" />
+    </div>
+  </div>
+</section>
+
+
+    <!-- Impact Section -->
+    <section class="impact" id="contact">
+      <h2>Our Impact So Far</h2>
+      <div class="impact-boxes">
+        <div class="impact-item">
+          <strong id="impact1">+0</strong>
+          <p>Participants</p>
+        </div>
+        <div class="impact-item">
+          <strong id="impact2">+0</strong>
+          <p>Partnerships</p>
+        </div>
+        <div class="impact-item">
+          <strong id="impact3">+0</strong>
+          <p>Social Media Reach</p>
+        </div>
+        <div class="impact-item">
+          <strong id="impact4">+0</strong>
+          <p>Nationalities</p>
+        </div>
+      </div>
+      <button class="btn-primary">Collaborate With Us !</button>
+    </section>
+
+  </div>
+
+  <footer>
+  <div class="footer-grid">
+    <div class="footer-column">
+      <h4>Event Hub</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="./speakers.html">Speakers</a></li>
+        <li>        <a href="./partners.html">Partners</a>
+</li>
+        <li><a href="./register.html">Register</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Contact Us</h4>
+      <ul>
+        <li><a href="mailto:Global.Village.Medina@Gmail.Com">Global.Village.Medina@Gmail.Com</a></li>
+        <li><a href="tel:+21628880729">+216 28 880 729</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Socials</h4>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/events/728683419516837" target="_blank"><img src="img/facebook.png" alt="Facebook Icon" /></a>
+        <a href="https://www.instagram.com/global_village_2k25/" target="_blank"><img src="img/instagram.png" alt="Instagram Icon" /></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+
+  <!-- JS: Hamburger + Countdown -->
+  <script>
+
+  const thumbnail = document.getElementById("video-thumbnail");
+  const video = document.getElementById("real-video");
+
+  thumbnail.addEventListener("click", () => {
+    thumbnail.style.display = "none"; // Hide the image
+    video.style.display = "block";    // Show the video
+    video.play();                     // Start playing automatically
+  });
+
+    function animateCounter(id, target) {
+      const el = document.getElementById(id);
+      let count = 0;
+      const speed = 20;
+      const increment = Math.ceil(target / 60);
+
+      const update = () => {
+        count += increment;
+        if (count > target) count = target;
+        el.innerText = '+' + count.toLocaleString();
+        if (count < target) requestAnimationFrame(update);
+      };
+
+      update();
+    }
+  function toggleCard(card) {
+    // Only run on screens <= 480px
+    if (window.innerWidth <= 480) {
+      card.classList.toggle('active');
+    }
+  }
+
+
+
+    // Trigger When Section Is Visible
+    let impactVisible = false;
+    window.addEventListener('scroll', () => {
+      const section = document.querySelector('.impact');
+      const rect = section.getBoundingClientRect();
+      if (!impactVisible && rect.top < window.innerHeight - 100) {
+        animateCounter("impact1", 100);
+        animateCounter("impact2", 20);
+        animateCounter("impact3", 40000);
+        animateCounter("impact4", 15);
+        impactVisible = true;
+      }
+    });
+     const scrollUpBtn = document.getElementById('scrollUpBtn');
+  window.addEventListener('scroll', () => {
+    const hero = document.getElementById('hero');
+    const heroBottom = hero.getBoundingClientRect().bottom;
+    if (heroBottom < 0) {
+      scrollUpBtn.style.display = 'block';
+    } else {
+      scrollUpBtn.style.display = 'none';
+    }
+  });
+    const hamburger = document.getElementById("hamburger");
+    const navMenu = document.getElementById("nav-menu");
+    hamburger.addEventListener("click", () => {
+      navMenu.classList.toggle("active");
+    });
+
+    const eventDate = new Date("2025-08-02T09:00:00").getTime();
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const diff = eventDate - now;
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+      document.getElementById("days").innerText = days < 0 ? "00" : days;
+      document.getElementById("hours").innerText = hours < 0 ? "00" : hours;
+      document.getElementById("minutes").innerText = minutes < 0 ? "00" : minutes;
+      document.getElementById("seconds").innerText = seconds < 0 ? "00" : seconds;
+    }
+    function pad(n) {
+      return n < 10 ? '0' + n : n;
+    }
+
+    setInterval(updateCountdown, 1000);
+    updateCountdown();
+
+
+
+  </script>
+
+</body>
+
+</html>
